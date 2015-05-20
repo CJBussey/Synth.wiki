@@ -1,6 +1,6 @@
 # Defining our goals
 
-### Integer index wavetable:
+### Integer indexed wavetable:
 - Sine wave
 - Square wave
 - Triangle wave
